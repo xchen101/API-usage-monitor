@@ -1,0 +1,14 @@
+# Secrets — never commit real keys
+.env
+*.env
+!.env.example
+
+# Local runtime state (spend/usage snapshots for daily deltas)
+snapshots.json
+
+# Node
+node_modules/
+npm-debug.log*
+
+# macOS
+.DS_Store
